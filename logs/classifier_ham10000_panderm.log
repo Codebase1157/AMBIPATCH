@@ -1,0 +1,7 @@
+2026-08-22 13:00:12 | INFO | classifier | Cohort: ham10000, features: panderm, descriptors: band
+2026-08-22 13:00:12 | INFO | classifier | Bootstrap resamples: 1000 (patient-clustered)
+2026-08-22 13:00:13 | INFO | classifier | 5-fold CV on training split selected L2 = 1.0
+2026-08-22 13:02:44 | INFO | classifier | Fitted logistic regression
+2026-08-22 13:02:50 | INFO | classifier | AUROC base       = 0.891 (0.874-0.907)
+2026-08-22 13:02:50 | INFO | classifier | AUROC band model = 0.907 (0.891-0.922)
+2026-08-22 13:02:50 | INFO | classifier | Paired bootstrap p = 0.008

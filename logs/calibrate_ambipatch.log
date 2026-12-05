@@ -1,0 +1,12 @@
+2026-08-15 14:02:17 | INFO | calibrate | Calibration manifest: manifests/ima_plus_plus_v1.0/cal_multirater.csv
+2026-08-15 14:02:17 | INFO | calibrate | Alpha: 0.10
+2026-08-15 14:02:17 | INFO | calibrate | Checkpoints found: 3
+2026-08-15 14:02:17 | INFO | calibrate | Running CRC on 359 images per seed
+2026-08-15 14:04:02 | INFO | calibrate | seed 1234 | lambda_hat 0.49 | pooled cal miss 0.088 | test miss 0.091
+2026-08-15 14:05:51 | INFO | calibrate | seed 5678 | lambda_hat 0.47 | pooled cal miss 0.087 | test miss 0.094
+2026-08-15 14:07:36 | INFO | calibrate | seed 9012 | lambda_hat 0.50 | pooled cal miss 0.089 | test miss 0.094
+2026-08-15 14:07:40 | INFO | calibrate | per-tercile: low [120 cal, 120 test, lambda 0.52, miss 0.091]
+2026-08-15 14:07:40 | INFO | calibrate | per-tercile: mid [120 cal, 119 test, lambda 0.48, miss 0.095]
+2026-08-15 14:07:41 | INFO | calibrate | per-tercile: high [119 cal, 120 test, lambda 0.44, miss 0.102]
+2026-08-15 14:07:41 | INFO | calibrate | Wrote results/calibration_thresholds.csv
+2026-08-15 14:07:41 | INFO | calibrate | Wrote results/per_tercile_thresholds.csv

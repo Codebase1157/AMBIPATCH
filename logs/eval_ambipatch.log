@@ -1,0 +1,9 @@
+2026-08-20 10:40:11 | INFO | evaluate | Config: configs/ambipatch_b1024.yaml
+2026-08-20 10:40:11 | INFO | evaluate | Split: test
+2026-08-20 10:40:11 | INFO | evaluate | No test-time augmentation, no ensembling.
+2026-08-20 10:40:12 | INFO | evaluate | Loaded 3 seed checkpoints
+2026-08-20 10:52:38 | INFO | evaluate | IMA++  | BIoU 69.9 ± 0.5 | DSC 91.6 ± 0.3 | HD95 14.5 ± 0.6
+2026-08-20 10:55:02 | INFO | evaluate | ISIC17 | DSC 87.9 ± 0.3
+2026-08-20 10:55:41 | INFO | evaluate | PH2    | DSC 92.1 ± 0.3 | BIoU 74.3 ± 0.5
+2026-08-20 11:24:17 | INFO | evaluate | ISIC24 | Spearman 0.81 ± 0.02 | bias 0.18 mm2
+2026-08-20 11:24:17 | INFO | evaluate | Wrote per-image predictions and metrics_summary.csv

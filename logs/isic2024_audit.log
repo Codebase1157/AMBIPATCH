@@ -1,0 +1,5 @@
+2026-09-15 08:30:00 | INFO | isic2024_audit | DUA: ISIC-DUA-2026-0147
+2026-09-15 08:30:00 | INFO | isic2024_audit | Selecting the primary lesion per imaged case; excluding any crop with a crop-level quality flag.
+2026-09-15 08:30:14 | INFO | isic2024_audit | Loaded 80,212 crops from 1,088 patients at 20 sites
+2026-09-15 08:30:14 | INFO | isic2024_audit | Class counts: 393 malignant (340 melanoma); 79,819 benign (826 biopsied)
+2026-09-15 08:30:14 | INFO | isic2024_audit | Wrote crop_counts_by_site.csv, crop_counts_by_class.csv, per_crop_metrics.csv

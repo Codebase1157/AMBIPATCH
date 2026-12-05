@@ -1,0 +1,6 @@
+2026-08-16 09:12:03 | INFO | bootstrap | Re-splits: 1000 of 359/359
+2026-08-16 09:12:03 | INFO | bootstrap | Alpha: 0.10
+2026-08-16 09:12:03 | INFO | bootstrap | Loaded 718 images (cal + test) with predictions
+2026-08-16 09:45:14 | INFO | bootstrap | Finished 1000 draws
+2026-08-16 09:45:14 | INFO | bootstrap | mean miss 0.094 | SD 0.008 | 23% of draws above alpha=0.10
+2026-08-16 09:45:14 | INFO | bootstrap | Wrote results/resplit_expectation.csv

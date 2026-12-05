@@ -1,0 +1,7 @@
+2026-08-22 13:00:12 | INFO | classifier | Cohort: isic2024, features: imagenet_vit, descriptors: band
+2026-08-22 13:00:12 | INFO | classifier | Bootstrap resamples: 1000 (patient-clustered)
+2026-08-22 13:00:13 | INFO | classifier | 5-fold CV on training split selected L2 = 1.0
+2026-08-22 13:02:44 | INFO | classifier | Fitted logistic regression
+2026-08-22 13:03:11 | INFO | classifier | pAUC base       = 0.162 (0.149-0.175)
+2026-08-22 13:03:11 | INFO | classifier | pAUC band model = 0.173
+2026-08-22 13:03:11 | INFO | classifier | Patient-clustered p = 0.021
