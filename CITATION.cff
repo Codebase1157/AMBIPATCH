@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the IJIES paper and this repository."
+title: "AmbiPatch: Ambiguity-guided adaptive patching with conformal boundary bands for skin lesion segmentation"
+authors:
+  - family-names: Sharma
+    given-names: Ruchi
+    email: ruchi478@gmail.com
+    affiliation: "Maharishi Markandeshwar Institute of Computer Technology and Business Management"
+  - family-names: Sandhu
+    given-names: Archana
+    affiliation: "Maharishi Markandeshwar Institute of Computer Technology and Business Management"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: Apache-2.0
+repository-code: "https://github.com/[account]/AmbiPatch"
+preferred-citation:
+  type: article
+  title: "Where Experts Disagree: Ambiguity-Guided Adaptive Patching with Conformal Boundary Bands for Skin Lesion Segmentation"
+  authors:
+    - family-names: Sharma
+      given-names: Ruchi
+    - family-names: Sandhu
+      given-names: Archana
+  journal: "International Journal of Intelligent Engineering and Systems"
+  year: 2026
+  notes: "Paper ID 20268232"
