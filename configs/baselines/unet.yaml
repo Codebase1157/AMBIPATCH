@@ -1,0 +1,12 @@
+name: unet
+architecture: unet_r16
+input_side: 512
+batch_size: 16
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 5
+optimizer:
+  name: adam
+  lr: 1.0e-4
+  weight_decay: 0.0
+seeds: [1234, 5678, 9012]

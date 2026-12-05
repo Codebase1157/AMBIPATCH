@@ -1,0 +1,6 @@
+name: uniform_8
+tokenizer: uniform
+patch_side: 8                   # 64 x 64 tokens = 4,096
+budget: 4096
+realised_tokens: 4096
+inherits: configs/ambipatch_b1024.yaml

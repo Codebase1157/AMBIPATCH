@@ -1,0 +1,6 @@
+cohort,features,descriptors,fit_split,n_fit,n_cv_folds,n_test,auroc,pauc
+ham10000,panderm,none,ham10000_train,7520,5,1881,0.891,
+ham10000,panderm,band,ham10000_train,7520,5,1881,0.907,
+isic2024,panderm,none,slice3d_train,400666,5,80212,,0.162
+isic2024,panderm,band,slice3d_train,400666,5,80212,,0.178
+isic2024,imagenet_vit,band,slice3d_train,400666,5,80212,,0.173

@@ -1,0 +1,10 @@
+seed,tercile,n_cal,n_test,lambda_hat,test_miss,test_area
+1234,low_contrast,120,120,0.52,0.091,0.37
+1234,mid_contrast,120,119,0.48,0.095,0.39
+1234,high_contrast,119,120,0.44,0.102,0.42
+5678,low_contrast,120,120,0.52,0.091,0.37
+5678,mid_contrast,120,119,0.48,0.095,0.39
+5678,high_contrast,119,120,0.44,0.102,0.42
+9012,low_contrast,120,120,0.52,0.091,0.37
+9012,mid_contrast,120,119,0.48,0.095,0.39
+9012,high_contrast,119,120,0.44,0.102,0.42

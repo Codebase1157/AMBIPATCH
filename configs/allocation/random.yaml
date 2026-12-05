@@ -1,0 +1,6 @@
+name: random_split
+tokenizer: adaptive_quadtree
+scorer: uniform_random
+budget: 1024
+realised_tokens: 1024
+inherits: configs/ambipatch_b1024.yaml

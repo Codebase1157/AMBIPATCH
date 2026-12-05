@@ -1,0 +1,15 @@
+name: medsam
+architecture: medsam_vit_b
+checkpoint_init: medsam_vit_b.pth
+train_box_source: dilated_consensus_mask
+test_box_source: nnunet_prediction
+input_side: 512
+batch_size: 8
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 5
+optimizer:
+  name: adamw
+  lr: 1.0e-4
+  weight_decay: 0.05
+seeds: [1234, 5678, 9012]

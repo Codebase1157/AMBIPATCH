@@ -1,0 +1,12 @@
+name: transunet
+architecture: transunet_vit_b
+input_side: 512
+batch_size: 10
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 5
+optimizer:
+  name: adamw
+  lr: 2.0e-5     # retuned on IMA++ val from {1e-4, 5e-5, 2e-5}
+  weight_decay: 0.05
+seeds: [1234, 5678, 9012]

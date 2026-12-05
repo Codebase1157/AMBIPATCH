@@ -1,0 +1,6 @@
+name: apt_style
+tokenizer: adaptive_quadtree
+scorer: pixelwise_entropy        # splits on predicted pixel-prob entropy
+budget: 1024
+realised_tokens: 1024
+inherits: configs/ambipatch_b1024.yaml

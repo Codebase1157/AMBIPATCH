@@ -1,0 +1,13 @@
+name: nnunet
+architecture: nnunet_2d_ensemble_disabled
+input_side: 512
+batch_size: 16
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 5
+optimizer:
+  name: sgd
+  lr: 1.0e-2
+  momentum: 0.99
+  weight_decay: 3.0e-5
+seeds: [1234, 5678, 9012]

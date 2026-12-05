@@ -1,0 +1,5 @@
+class,subtype,label_source,n
+malignant,melanoma,histopathology,340
+malignant,non-melanoma,histopathology,53
+benign,biopsied,histopathology,826
+benign,unbiopsied/indeterm.,clinical,78993

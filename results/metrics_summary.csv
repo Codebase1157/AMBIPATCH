@@ -1,0 +1,9 @@
+cohort,method,metric,mean,sd
+IMA++,AmbiPatch_B1024,BIoU,69.9,0.5
+IMA++,AmbiPatch_B1024,DSC,91.6,0.3
+IMA++,AmbiPatch_B1024,HD95,14.5,0.6
+ISIC_2017,AmbiPatch_B1024,DSC,87.9,0.3
+PH2,AmbiPatch_B1024,DSC,92.1,0.3
+PH2,AmbiPatch_B1024,BIoU,74.3,0.5
+ISIC_2024,AmbiPatch_B1024,Spearman_rho,0.81,0.02
+ISIC_2024,AmbiPatch_B1024,Bias_mm2,0.18,0.06

@@ -1,0 +1,12 @@
+name: mamba_lite_unet
+architecture: mamba_lite_unet
+input_side: 512
+batch_size: 16
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 5
+optimizer:
+  name: adamw
+  lr: 5.0e-5
+  weight_decay: 0.05
+seeds: [1234, 5678, 9012]

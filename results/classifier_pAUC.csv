@@ -1,0 +1,4 @@
+cohort,encoder,descriptors,pAUC,ci_lo,ci_hi,p_paired_bootstrap,p_patient_clustered
+isic2024,panderm,none,0.162,0.149,0.175,,
+isic2024,panderm,band,0.178,0.164,0.192,0.012,0.021
+isic2024,imagenet_vit,band,0.173,0.157,0.189,,

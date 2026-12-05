@@ -1,0 +1,4 @@
+metric,value,ci_lo,ci_hi,n
+top_decile_patches_rater_sd_gt_0_3,0.784,0.745,0.821,4593
+implausible_crops_both_readers,41,,,1500
+misplaced_contour_of_implausible,22,,,41

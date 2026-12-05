@@ -1,0 +1,3 @@
+consensus,pooled_miss_a010,pooled_area_ratio,biou_vs_arta_points
+majority_vote,0.093,0.39,1.9
+staple,0.091,0.4,1.7

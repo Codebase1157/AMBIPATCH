@@ -1,0 +1,8 @@
+name: arta_style
+tokenizer: adaptive_quadtree
+scorer: boundary_head           # trained on y* edges within our quadtree
+# NOTE: does not include ARTA's original learned scorer or refinement stages.
+# This isolates the allocation rule (see Section 4.3 and R2.6).
+budget: 1024
+realised_tokens: 1024
+inherits: configs/ambipatch_b1024.yaml

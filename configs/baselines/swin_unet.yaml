@@ -1,0 +1,12 @@
+name: swin_unet
+architecture: swin_unet_tiny
+input_side: 512
+batch_size: 12
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 5
+optimizer:
+  name: adamw
+  lr: 5.0e-5
+  weight_decay: 0.05
+seeds: [1234, 5678, 9012]

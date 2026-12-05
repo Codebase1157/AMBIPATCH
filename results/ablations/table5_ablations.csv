@@ -1,0 +1,12 @@
+variant,biou_mean,delta_biou,ci_lo,ci_hi,spearman_rho,band_area,p_raw,p_holm
+Full AmbiPatch,69.9,0.0,,,0.68,0.39,,
+Allocation by entropy,67.1,-2.8,-3.5,-2.1,0.41,0.46,5e-05,0.0001
+Allocation by boundary score,68.0,-1.9,-2.5,-1.3,0.47,0.43,0.0002,0.0007
+Uniform 16-px grid (N=1024),64.8,-5.1,-5.9,-4.3,,0.47,3e-06,0.0001
+Uniform 8-px grid (N=4096),68.7,-1.2,-1.9,-0.5,,0.41,0.004,0.02
+No single-rater pseudo-targets,68.6,-1.3,-2.0,-0.6,0.58,0.44,0.002,0.011
+Quadtree depth limited to 8 px,68.3,-1.6,-2.3,-0.9,0.63,0.42,0.0007,0.004
+Measured target in Eq. (5),69.0,-0.9,-1.9,0.1,0.68,0.42,0.015,0.07
+Uniform band margin,69.9,0.0,,,0.68,0.52,,
+PanDerm encoder (not DINOv3),70.2,0.3,-0.5,1.1,0.69,0.38,0.045,0.18
+No annotator embedding,69.3,-0.6,-1.2,0.0,0.65,0.42,0.006,0.03

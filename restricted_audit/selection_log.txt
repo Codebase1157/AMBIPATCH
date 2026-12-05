@@ -1,0 +1,8 @@
+2026-09-15 08:30:14 | isic2024_audit | DUA: ISIC-DUA-2026-0147
+2026-09-15 08:30:14 | isic2024_audit | Input release: ISIC 2024 SLICE-3D v2024.1.0
+2026-09-15 08:30:14 | isic2024_audit | Read 401,059 crops
+2026-09-15 08:30:15 | isic2024_audit | Kept primary lesion per case: 82,414 crops
+2026-09-15 08:30:15 | isic2024_audit | Dropped quality-flagged crops: 2,202
+2026-09-15 08:30:15 | isic2024_audit | Final subset: 80,212 crops
+2026-09-15 08:30:15 | isic2024_audit | Class breakdown: 393 malignant (340 melanoma), 79,819 benign (826 biopsied)
+2026-09-15 08:30:16 | isic2024_audit | Wrote 80,212-row selection manifest to private storage; shared aggregates to restricted_audit/

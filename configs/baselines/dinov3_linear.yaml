@@ -1,0 +1,13 @@
+name: dinov3_linear
+architecture: dinov3_vit_b_16_frozen
+decoder: linear
+input_side: 512
+batch_size: 32
+schedule:
+  epochs_per_stage: 100
+  warmup_epochs: 2
+optimizer:
+  name: adamw
+  lr: 1.0e-4      # decoder only; backbone frozen
+  weight_decay: 0.05
+seeds: [1234, 5678, 9012]

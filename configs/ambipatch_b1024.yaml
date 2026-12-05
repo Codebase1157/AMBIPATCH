@@ -1,0 +1,50 @@
+# AmbiPatch, B = 1,024 (realised N = 1,024)
+name: ambipatch_b1024
+budget: 1024
+realised_tokens: 1024
+
+model:
+  coarse_encoder: dinov3_vit_b_16          # frozen; no grad
+  coarse_encoder_ckpt: facebook/dinov3-vitb16-pretrain-lvd1689m
+  fine_encoder: dinov3_vit_b_16            # initialised from same checkpoint; fine-tuned
+  decoder: linear_patch
+  allocator:
+    hidden: 1024
+    side_emb_dim: 64
+
+input:
+  side: 512
+  channels: 3
+
+losses:
+  huber_delta: 0.05                        # Eq. (9) breakpoint
+  epsilon: 0.01                            # band half-width floor
+  seg_weight: 1.0
+  amb_weight: 1.0
+  patch_weight: 0.5
+  boundary_weight: 0.2
+
+optimizer:
+  name: adamw
+  lr: 2.0e-5                               # fine-tuned backbone + allocator
+  weight_decay: 0.05
+  betas: [0.9, 0.999]
+
+schedule:
+  epochs_per_stage: 100                    # 3 stages
+  warmup_epochs: 5
+  cosine_min_lr: 1.0e-6
+  batch_size: 8
+  accumulate_grad: 2                       # effective batch = 16
+
+augmentation:
+  random_flip: true
+  random_rotate: 90
+  colour_jitter: 0.1
+  cutout: false
+
+calibration:
+  alpha: 0.10
+  per_tercile: true
+
+seeds: [1234, 5678, 9012]
